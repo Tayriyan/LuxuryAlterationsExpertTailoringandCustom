@@ -1,0 +1,1104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tayriyan | Bespoke Tailor &amp; Bridal Alterations in Warwick, RI</title>
+<meta name="description" content="Tayriyan is a luxury bespoke tailor in Warwick, RI offering custom suits tailoring, designer dress alterations, bridal and wedding dress alterations, men's tailoring, evening gown alterations and couture tailoring. Call 401-327-6605.">
+<link rel="canonical" href="http://tayriyan.com/">
+<meta property="og:title" content="Tayriyan Bespoke Tailor Warwick, RI">
+<meta property="og:description" content="Luxury bespoke and custom tailoring in Warwick, RI. Bridal gown alterations, men's tailoring, evening gowns and high-end designer alterations.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="http://tayriyan.com/">
+<meta property="og:image" content="https://i.postimg.cc/gjSsGDGJ/dress-alterations.jpg">
+<style>
+  :root{
+    --charcoal:#241f1c;
+    --charcoal-2:#332b26;
+    --gold:#af8a4f;
+    --gold-2:#d8b877;
+    --thread:#7c5c4c;
+    --bg:#faf6ef;
+    --card:#ffffff;
+    --text:#241f1c;
+    --muted:#69605a;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:"Georgia", "Iowan Old Style", "Palatino Linotype", serif;
+    font-weight:400;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+  }
+  h1,h2,h3,h4{
+    font-family:"Georgia", "Iowan Old Style", "Palatino Linotype", serif;
+    font-weight:700;
+    color:var(--charcoal);
+    margin:0 0 14px;
+    letter-spacing:0.01em;
+  }
+  p{margin:0 0 16px; font-weight:400; font-family:"Trebuchet MS", Arial, sans-serif;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block; border-radius:2px;}
+  .container{max-width:1180px; margin:0 auto; padding:0 24px;}
+  .page{display:none;}
+  .page.active{display:block;}
+
+  /* Header */
+  header{
+    background:var(--charcoal);
+    color:#fff;
+    position:sticky;
+    top:0;
+    z-index:500;
+    box-shadow:0 4px 18px rgba(0,0,0,0.18);
+  }
+  .header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 24px;
+    gap:20px;
+    flex-wrap:wrap;
+  }
+  .phone-block{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:700;
+    font-size:1.05rem;
+    color:var(--gold-2);
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  .phone-block svg{flex-shrink:0;}
+  nav{
+    display:flex;
+    gap:26px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  nav a{
+    font-weight:700;
+    font-size:0.92rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    padding:8px 4px;
+    border-bottom:2px solid transparent;
+    transition:border-color .2s, color .2s;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  nav a:hover, nav a.active-link{
+    border-color:var(--gold);
+    color:var(--gold-2);
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .brand img{
+    width:52px;
+    height:52px;
+    border-radius:50%;
+    object-fit:cover;
+    border:1px solid var(--gold);
+  }
+  .brand-name{
+    font-weight:700;
+    font-size:1.15rem;
+    line-height:1.1;
+    color:#fff;
+    letter-spacing:0.04em;
+  }
+  .brand-name span{
+    display:block;
+    font-size:0.62rem;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--gold-2);
+    font-family:"Trebuchet MS", Arial, sans-serif;
+    font-weight:400;
+    margin-top:2px;
+  }
+  .book-btn{
+    background:linear-gradient(135deg, var(--gold) 0%, var(--gold-2) 100%);
+    color:var(--charcoal);
+    font-weight:700;
+    padding:11px 22px;
+    border-radius:2px;
+    border:none;
+    cursor:pointer;
+    font-size:0.85rem;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+    box-shadow:0 6px 16px rgba(175,138,79,0.35);
+    transition:transform .2s, box-shadow .2s;
+  }
+  .book-btn:hover{transform:translateY(-2px); box-shadow:0 10px 22px rgba(175,138,79,0.45);}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg, var(--charcoal) 0%, var(--charcoal-2) 60%, #3f342c 100%);
+    color:#fff;
+    padding:70px 0 90px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    top:-120px;
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(216,184,119,0.22) 0%, transparent 70%);
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:40px;
+    align-items:center;
+    position:relative;
+    z-index:2;
+  }
+  .hero h1{
+    color:#fff;
+    font-size:2.5rem;
+    line-height:1.25;
+    margin-bottom:18px;
+  }
+  .hero p.lead{
+    color:#e4dcd0;
+    font-size:1.08rem;
+    max-width:540px;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  .hero-badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:24px;
+  }
+  .badge{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(216,184,119,0.4);
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:0.82rem;
+    font-weight:700;
+    color:var(--gold-2);
+    font-family:"Trebuchet MS", Arial, sans-serif;
+    letter-spacing:0.02em;
+  }
+  .hero-ctas{
+    display:flex;
+    gap:14px;
+    margin-top:30px;
+    flex-wrap:wrap;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg, var(--gold) 0%, var(--gold-2) 100%);
+    color:var(--charcoal);
+    font-weight:700;
+    padding:14px 26px;
+    border-radius:2px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+    letter-spacing:0.03em;
+    box-shadow:0 8px 20px rgba(175,138,79,0.35);
+  }
+  .btn-secondary{
+    background:transparent;
+    color:#fff;
+    font-weight:700;
+    padding:14px 26px;
+    border-radius:2px;
+    border:1px solid rgba(255,255,255,0.4);
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  .hero-photo{
+    border-radius:6px;
+    overflow:hidden;
+    box-shadow:0 25px 50px rgba(0,0,0,0.35);
+    border:1px solid rgba(216,184,119,0.3);
+  }
+  .hero-photo img{border-radius:6px;}
+
+  /* Sections */
+  section{padding:70px 0;}
+  .section-tight{padding:50px 0;}
+  .eyebrow{
+    color:var(--gold);
+    font-weight:700;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    font-size:0.8rem;
+    margin-bottom:10px;
+    display:block;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  .section-head{
+    max-width:680px;
+    margin-bottom:40px;
+  }
+  .section-head.center{margin-left:auto; margin-right:auto; text-align:center;}
+
+  .grid-3{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+  }
+  .grid-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+  }
+
+  .card{
+    background:var(--card);
+    border-radius:6px;
+    padding:28px;
+    box-shadow:0 10px 30px rgba(36,31,28,0.08);
+    border:1px solid #eee6da;
+  }
+  .icon-circle{
+    width:54px;
+    height:54px;
+    border-radius:50%;
+    background:linear-gradient(135deg, var(--charcoal) 0%, var(--charcoal-2) 100%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:16px;
+  }
+  .icon-circle svg{stroke:var(--gold-2);}
+
+  /* services */
+  .service-card{
+    background:var(--card);
+    border-radius:6px;
+    overflow:hidden;
+    box-shadow:0 12px 32px rgba(36,31,28,0.1);
+    border:1px solid #eee6da;
+    margin-bottom:30px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+  }
+  .service-card.reverse{direction:rtl;}
+  .service-card.reverse > div{direction:ltr;}
+  .service-img{height:100%; min-height:260px; overflow:hidden;}
+  .service-img img{width:100%; height:100%; object-fit:cover; border-radius:0;}
+  .service-content{padding:34px;}
+  .service-content h3{font-size:1.35rem;}
+  .service-content p{font-family:"Trebuchet MS", Arial, sans-serif;}
+  .cta-link{
+    color:var(--charcoal);
+    font-weight:700;
+    border-bottom:2px solid var(--gold);
+    display:inline-flex;
+    gap:6px;
+    align-items:center;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+
+  /* about / faq */
+  .faq-item{
+    border-bottom:1px solid #e6ddce;
+    padding:18px 0;
+  }
+  .faq-item h4{font-size:1.05rem; margin-bottom:8px;}
+  .faq-item p{font-family:"Trebuchet MS", Arial, sans-serif;}
+
+  .stats-strip{
+    background:var(--charcoal);
+    color:#fff;
+    padding:36px 0;
+  }
+  .stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    text-align:center;
+    gap:20px;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  .stats-grid div strong{
+    display:block;
+    font-size:2rem;
+    color:var(--gold-2);
+    font-family:"Georgia", serif;
+  }
+
+  /* contact */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+  }
+  form{
+    background:var(--card);
+    border-radius:6px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(36,31,28,0.08);
+    border:1px solid #eee6da;
+  }
+  label{
+    display:block;
+    font-weight:700;
+    margin-bottom:6px;
+    font-size:0.9rem;
+    color:var(--charcoal);
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  input, textarea{
+    width:100%;
+    padding:12px 14px;
+    border-radius:4px;
+    border:1px solid #d9cfbf;
+    margin-bottom:18px;
+    font-family:"Trebuchet MS", sans-serif;
+    font-size:0.95rem;
+  }
+  textarea{min-height:120px; resize:vertical;}
+  .submit-btn{
+    background:linear-gradient(135deg, var(--gold) 0%, var(--gold-2) 100%);
+    color:var(--charcoal);
+    font-weight:700;
+    padding:13px 26px;
+    border-radius:2px;
+    border:none;
+    cursor:pointer;
+    width:100%;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+    letter-spacing:0.03em;
+  }
+  .info-row{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    margin-bottom:22px;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+  .info-row .icon-circle{flex-shrink:0; margin-bottom:0;}
+  .map-wrap{
+    border-radius:6px;
+    overflow:hidden;
+    margin-top:24px;
+    box-shadow:0 10px 30px rgba(36,31,28,0.08);
+  }
+  .map-wrap iframe{width:100%; height:340px; border:0; display:block;}
+
+  /* floating call */
+  .float-call{
+    position:fixed;
+    bottom:24px;
+    right:24px;
+    background:linear-gradient(135deg, var(--gold) 0%, var(--gold-2) 100%);
+    color:var(--charcoal);
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 10px 26px rgba(175,138,79,0.5);
+    z-index:600;
+    animation:pulse 2.4s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(175,138,79,0.5);}
+    70%{box-shadow:0 0 0 14px rgba(175,138,79,0);}
+    100%{box-shadow:0 0 0 0 rgba(175,138,79,0);}
+  }
+
+  /* footer */
+  footer{
+    background:var(--charcoal);
+    color:#d6cdc1;
+    padding:50px 0 24px;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:36px;
+    margin-bottom:30px;
+  }
+  .footer-brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .footer-brand img{
+    width:52px; height:52px; border-radius:50%; object-fit:cover; border:1px solid var(--gold);
+  }
+  footer h4{color:#fff; font-size:1rem; margin-bottom:14px;}
+  footer ul{list-style:none; padding:0; margin:0; font-family:"Trebuchet MS", Arial, sans-serif;}
+  footer li{margin-bottom:10px;}
+  footer p{font-family:"Trebuchet MS", Arial, sans-serif;}
+  footer a:hover{color:var(--gold-2);}
+  .social-row{display:flex; gap:12px; margin-top:16px;}
+  .social-row a{
+    width:36px; height:36px; border-radius:50%;
+    background:rgba(255,255,255,0.08);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.12);
+    padding-top:20px;
+    text-align:center;
+    font-size:0.85rem;
+    color:#a89c8d;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+  }
+
+  @media (max-width:920px){
+    .header-inner{justify-content:center;}
+    nav{order:3; width:100%;}
+    .hero-grid, .grid-2, .contact-grid{grid-template-columns:1fr;}
+    .grid-3{grid-template-columns:1fr;}
+    .service-card, .service-card.reverse{grid-template-columns:1fr; direction:ltr;}
+    .stats-grid{grid-template-columns:1fr 1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .hero h1{font-size:1.9rem;}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner container">
+    <div class="phone-block">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <a href="tel:+14013276605">401-327-6605</a>
+    </div>
+    <nav>
+      <a href="#home" class="nav-link active-link" data-page="home">Home</a>
+      <a href="#about" class="nav-link" data-page="about">About</a>
+      <a href="#services" class="nav-link" data-page="services">Services</a>
+      <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+    </nav>
+    <div style="display:flex; align-items:center; gap:18px;">
+      <div class="brand">
+        <img src="https://i.postimg.cc/gjSsGDGJ/dress-alterations.jpg" alt="Tayriyan bespoke tailor logo">
+        <span class="brand-name">Tayriyan<span>Bespoke Tailoring</span></span>
+      </div>
+      <button class="book-btn" onclick="window.location.hash='contact'">Book a Fitting</button>
+    </div>
+  </div>
+</header>
+
+<!-- HOME PAGE -->
+<main>
+<section id="page-home" class="page active">
+
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Bespoke Tailor in Warwick, RI</span>
+        <h1>Discover The Pinnacle of Craftsmanship</h1>
+        <p class="lead">Tayriyan is a luxury bespoke and custom tailoring house serving Warwick and the surrounding Rhode Island area. Our tailors specialize in high-end alterations, from designer dress alterations to custom suits tailoring. As a specialized bridal tailor, we provide meticulous wedding dress alterations, including custom wedding dress alterations for your special day.</p>
+        <div class="hero-badges">
+          <span class="badge">Bespoke Tailoring</span>
+          <span class="badge">Bridal Alterations Specialist</span>
+          <span class="badge">Men's &amp; Women's Tailoring</span>
+        </div>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="tel:+14013276605">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 401-327-6605
+          </a>
+          <a class="btn-secondary" href="#services" onclick="navigate('services')">View Services</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5da7c8d4a6900hx4dyMI/image13_d1450.jpeg" alt="Tailor adjusting a garment at Tayriyan Warwick RI">
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-strip">
+    <div class="container stats-grid">
+      <div><strong>Bespoke</strong>Made To Measure</div>
+      <div><strong>Mon-Sat</strong>11:30am - 6:30pm</div>
+      <div><strong>Bridal</strong>&amp; Formal Specialists</div>
+      <div><strong>5 Star</strong>Client Reviews</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Why Warwick Trusts Tayriyan</span>
+        <h2>Luxury Alterations Built On Precision</h2>
+      </div>
+      <p style="max-width:800px; margin:0 auto 40px; text-align:center; color:var(--muted); font-family:'Trebuchet MS', Arial, sans-serif;">Our luxury tailor is an expert in high-end alterations, from designer dress alterations to custom suits tailoring. Whether you need evening gown alterations or couture tailoring for a unique piece, our professional tailor delivers unparalleled quality and precision on every garment that comes through our Bald Hill Rd studio. Experience the difference of true bespoke tailoring.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2l1.5 4h9L18 2"/><path d="M4 6l3-4h10l3 4-4 4v12H8V10z"/></svg></div>
+          <h3>Bridal Tailor &amp; Wedding Dress Alterations</h3>
+          <p>As a specialized bridal tailor, we provide meticulous wedding dress alterations, including custom wedding dress alterations tailored precisely to your body and your gown, so your walk down the aisle feels effortless.</p>
+        </div>
+        <div class="card">
+          <div class="icon-circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4 12H2M22 12h-2"/><circle cx="12" cy="12" r="6"/></svg></div>
+          <h3>Custom Suits &amp; Men's Tailoring</h3>
+          <p>Our men's tailoring services ensure a perfect fit for any suit or formal wear, from custom suits tailoring built from scratch to precise suit alterations on a jacket you already love.</p>
+        </div>
+        <div class="card">
+          <div class="icon-circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 10-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg></div>
+          <h3>Evening Gown &amp; Couture Alterations</h3>
+          <p>Evening gown alterations and couture tailoring for a unique piece deserve a delicate hand. Our professional tailor delivers unparalleled quality and precision for every red-carpet or special-occasion look.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;">
+    <div class="container grid-2">
+      <div>
+        <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5da9e6f2c3cce8hBz0Lw/image5-1_d600.JPG" alt="Bridal gown alterations detail at Tayriyan Warwick RI">
+      </div>
+      <div>
+        <span class="eyebrow">Bridal Specialty</span>
+        <h2>Custom Wedding Dress Alterations</h2>
+        <p style="color:var(--muted); font-family:'Trebuchet MS', Arial, sans-serif;">Your wedding dress deserves a bridal tailor who understands boning, bustles, lace appliques, and delicate fabrics. At Tayriyan, our wedding dress alterations cover hemming, bodice tailoring, sleeve and strap adjustments, and full custom wedding dress alterations for brides who want their gown restyled or rebuilt around them. We also handle bridal alterations for bridesmaids, mothers of the bride, and formal wear alterations for the entire wedding party.</p>
+        <a class="cta-link" href="#services" onclick="navigate('services')">See Bridal &amp; Tailoring Services
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--bg);">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">How It Works</span>
+        <h2>Bespoke Tailoring, Made Simple</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Call or Book Online</h3>
+          <p>Reach our studio at 401-327-6605 or use the contact form to describe your custom tailoring, bridal alterations, or formal wear alterations needs. We will walk you through timelines and pricing up front.</p>
+        </div>
+        <div class="card">
+          <h3>Your First Fitting</h3>
+          <p>One of our professional tailors takes precise measurements and pins the garment, whether it's a wedding dress, evening gown, or custom suit, so every adjustment is marked exactly where it needs to be.</p>
+        </div>
+        <div class="card">
+          <h3>The Fit Gets Perfected</h3>
+          <p>We do not consider a project finished until the garment fits flawlessly, whether that means a final bridal fitting, a finished bespoke suit, or a couture piece altered to your exact measurements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="container">
+      <div class="card" style="background:linear-gradient(135deg, var(--charcoal) 0%, var(--charcoal-2) 100%); color:#fff; padding:46px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;">
+        <div>
+          <h3 style="color:#fff;">Ready for your next fitting?</h3>
+          <p style="color:#d6cdc1; margin-bottom:0; font-family:'Trebuchet MS', Arial, sans-serif;">Open Monday through Saturday, 11:30am to 6:30pm. Call now to reserve your appointment.</p>
+        </div>
+        <a class="btn-primary" href="tel:+14013276605">Call 401-327-6605</a>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ABOUT PAGE -->
+<section id="page-about" class="page">
+  <section style="background:var(--charcoal); color:#fff; padding:60px 0;">
+    <div class="container">
+      <span class="eyebrow">About Tayriyan</span>
+      <h1 style="color:#fff;">A Bespoke Tailoring House Built On Precision and Trust</h1>
+      <p style="color:#d6cdc1; max-width:700px; margin:0; font-family:'Trebuchet MS', Arial, sans-serif;">Tayriyan was founded to bring true bespoke tailoring back to Warwick, Rhode Island, one garment, one fitting, and one perfect seam at a time.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container grid-2">
+      <div>
+        <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5da9e704703e78heiaCr/image8_d600.jpeg" alt="Tailor crafting a garment at Tayriyan Warwick RI workshop">
+      </div>
+      <div>
+        <h2>Our Story</h2>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Discover the pinnacle of craftsmanship with our bespoke and custom tailoring services. Our luxury tailor is an expert in high-end alterations, from designer dress alterations to custom suits tailoring. Tayriyan began as a small studio dedicated to one idea: a garment should be built or adjusted around the person wearing it, not the other way around.</p>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">As a specialized bridal tailor, we provide meticulous wedding dress alterations, including custom wedding dress alterations for your special day. Our men's tailoring services ensure a perfect fit for any suit or formal wear. Whether you need evening gown alterations or couture tailoring for a unique piece, our professional tailor delivers unparalleled quality and precision.</p>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Every client at our 737 Bald Hill Rd studio works directly with a tailor who takes the time to understand the garment, the fabric, and the occasion. Experience the difference of true bespoke tailoring.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">What Sets Us Apart</span>
+        <h2>Professional, Detail-Driven, Always Precise</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+          <h3>Professional Tailor On Every Fitting</h3>
+          <p>Every alteration and custom build passes through the hands of a professional tailor who understands construction, fabric behavior, and fit, not just hemming.</p>
+        </div>
+        <div class="card">
+          <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h3>Open Six Days a Week</h3>
+          <p>We're open Monday through Saturday from 11:30am to 6:30pm, making it easy to schedule fittings around work, wedding planning, or a tight event deadline.</p>
+        </div>
+        <div class="card">
+          <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg></div>
+          <h3>Bridal &amp; Couture Specialty</h3>
+          <p>From custom wedding dress alterations to couture tailoring for a unique piece, our team handles delicate fabrics, boning, beading, and intricate lace with confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--bg);">
+    <div class="container" style="max-width:820px;">
+      <div class="section-head center">
+        <span class="eyebrow">Frequently Asked Questions</span>
+        <h2>Answers Before Your Fitting</h2>
+      </div>
+
+      <div class="faq-item">
+        <h4>What kind of clothing alterations do you handle?</h4>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">We handle a full range of clothing alterations, from suit alterations and dress alterations to formal wear alterations and everyday garment repairs, for both men's and women's clothing.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Do you specialize in wedding dress alterations?</h4>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Yes. As a dedicated bridal tailor, wedding dress alterations and custom wedding dress alterations are one of our core specialties, including bustles, hemming, bodice tailoring, and restyling.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Can you build a custom suit from scratch?</h4>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Absolutely. Custom suits tailoring and men's tailoring services are a major part of what we do, from initial measurements through final fitting.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Do you work on designer or couture pieces?</h4>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Yes, designer dress alterations and couture tailoring require extra care, and our tailors are experienced with high-end fabrics, structured linings, and intricate detailing.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What are your hours and how do I pay?</h4>
+        <p style="font-family:'Trebuchet MS', Arial, sans-serif;">We're open Monday through Saturday from 11:30am to 6:30pm. We accept cash and credit card payments.</p>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- SERVICES PAGE -->
+<section id="page-services" class="page">
+  <section style="background:var(--charcoal); color:#fff; padding:60px 0;">
+    <div class="container">
+      <span class="eyebrow">Our Services</span>
+      <h1 style="color:#fff;">Tailoring &amp; Alteration Services in Warwick, RI</h1>
+      <p style="color:#d6cdc1; max-width:700px; margin:0; font-family:'Trebuchet MS', Arial, sans-serif;">From custom suits tailoring to bridal gown alterations, here is everything our bespoke tailoring team can take care of.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://images.pexels.com/photos/6766383/pexels-photo-6766383.jpeg" alt="Custom suits tailoring at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Custom Suits Tailoring</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">A great suit starts with precise measurements and quality construction. Our custom suits tailoring service builds a jacket and trouser set around your exact body, shoulder line, and posture, rather than adjusting an off-the-rack piece to fit. We walk you through fabric selection, silhouette, and finishing details so the finished suit reflects both your proportions and your personal style.</p>
+          <a class="cta-link" href="tel:+14013276605">Book a Custom Suit Fitting <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reverse">
+        <div class="service-img">
+          <img src="https://i.postimg.cc/kG1s7c72/luxury-tailor.jpg" alt="Men's tailoring services at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Men's Tailoring Services</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Our men's tailoring services ensure a perfect fit for any suit or formal wear, from a single jacket adjustment to a full wardrobe of dress shirts and trousers. We take in or let out seams, adjust shoulders and sleeves, and shorten or lengthen trousers so every piece sits exactly right for your build.</p>
+          <a class="cta-link" href="tel:+14013276605">Schedule Men's Tailoring <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://i.postimg.cc/0jWn9f96/men-s-tailor.jpg" alt="Suit alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Suit Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Already own a suit you love but it no longer fits quite right? Our suit alterations service can take in a waistband, shorten sleeves, taper trousers, or rework the shoulders so the fit matches your body today, extending the life of a garment you'd otherwise retire.</p>
+          <a class="cta-link" href="tel:+14013276605">Request Suit Alterations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reverse">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5da7c8d39fb24rzsjE63/image12_d600.jpeg" alt="Wedding dress alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Wedding Dress Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">As a specialized bridal tailor, we provide meticulous wedding dress alterations for every gown style, including hemming, taking in the bodice, adjusting straps or sleeves, and building a bustle so you can dance comfortably at the reception. We recommend starting your first fitting six to eight weeks before your wedding date.</p>
+          <a class="cta-link" href="tel:+14013276605">Book a Bridal Fitting <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5da9e6fe2d54fApBJGdi/image7_d600.jpeg" alt="Custom wedding dress alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Custom Wedding Dress Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Wearing a family heirloom gown, a vintage find, or a dress that needs more than a simple hem? Our custom wedding dress alterations service can restyle necklines, add sleeves, resize the entire silhouette, or rebuild sections of the gown so it feels made specifically for you.</p>
+          <a class="cta-link" href="tel:+14013276605">Ask About Custom Bridal Work <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reverse">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5d5a166b197eatTGKIG3/modern-vintage-2.jpeg" alt="Bridal alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Bridal Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Beyond the bride's own gown, our bridal alterations cover bridesmaid dresses, mother-of-the-bride outfits, and flower girl dresses. We coordinate fittings for the full wedding party so everyone looks their best on the big day, often completing formal alterations in just a few days.</p>
+          <a class="cta-link" href="tel:+14013276605">Plan Bridal Party Fittings <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5d5a125d8455bbLV7UKE/modern-vintage-3.jpeg" alt="Evening gown alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Evening Gown Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Whether you're headed to a gala, prom, or red-carpet event, our evening gown alterations service ensures every drape, slit, and seam sits exactly where it should. We work with structured fabrics, boning, and embellished details with the same care as our bridal work.</p>
+          <a class="cta-link" href="tel:+14013276605">Book Evening Gown Fitting <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reverse">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5daa35356bb34mWisSBG/1_d400.jpeg" alt="Designer dress alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Designer Dress Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Designer garments deserve a tailor who respects the original construction. Our designer dress alterations service adjusts fit and proportion while preserving the integrity of high-end fabrics, linings, and detailing, so the piece still reads as the designer intended.</p>
+          <a class="cta-link" href="tel:+14013276605">Request Designer Alterations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5daa353d78981bKVxHd0/3_d400.jpeg" alt="Couture tailoring at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Couture Tailoring</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">For one-of-a-kind pieces that require more than a standard alteration, our couture tailoring service offers pattern adjustments, hand-finishing, and structural rework. This is the level of detail we bring to heirloom garments, statement pieces, and complex reconstructions.</p>
+          <a class="cta-link" href="tel:+14013276605">Discuss a Couture Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reverse">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5daa354201b2beVvA1Kb/4_d600.jpeg" alt="Bespoke tailoring at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Bespoke Tailoring</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">True bespoke tailoring starts from a blank pattern built entirely around your measurements. From fabric sourcing to the final fitting, our bespoke tailoring process is a collaborative one, giving you a garment that exists nowhere else.</p>
+          <a class="cta-link" href="tel:+14013276605">Start a Bespoke Order <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5daa3549df717E60T1vt/6_d400.jpeg" alt="High end alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>High-End Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Our high-end alterations service is built for delicate, structured, and hard-to-source fabrics that a general tailor might turn away, from silk and lace to heavy wool and structured linings, handled with the precision they deserve.</p>
+          <a class="cta-link" href="tel:+14013276605">Ask About High-End Alterations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reverse">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5daa3554844eeyhgBxVc/8-1_d400.jpeg" alt="Luxury alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Luxury Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">From formal wear alterations to everyday luxury alterations, our team treats every garment, whatever its price point, with the same attention to detail, giving you a boutique-level fitting experience in Warwick, RI.</p>
+          <a class="cta-link" href="tel:+14013276605">Book a Luxury Alteration <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://storage.googleapis.com/wzukusers/user-27064651/images/5daa355be3033SMXr4d2/12_d400.jpeg" alt="Dress alterations and clothing alterations at Tayriyan Warwick RI" loading="lazy">
+        </div>
+        <div class="service-content">
+          <h3>Dress &amp; Clothing Alterations</h3>
+          <p style="font-family:'Trebuchet MS', Arial, sans-serif;">Beyond formal wear, we handle everyday dress alterations and clothing alterations, from hemming pants to resizing a favorite dress, so your wardrobe fits the way it should, garment by garment.</p>
+          <a class="cta-link" href="tel:+14013276605">Book General Alterations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="page-contact" class="page">
+  <section style="background:var(--charcoal); color:#fff; padding:60px 0;">
+    <div class="container">
+      <span class="eyebrow">Get In Touch</span>
+      <h1 style="color:#fff;">Contact Tayriyan Bespoke Tailor</h1>
+      <p style="color:#d6cdc1; max-width:700px; margin:0; font-family:'Trebuchet MS', Arial, sans-serif;">Reach out to schedule a fitting for custom tailoring, bridal alterations, or any of our high-end alteration services in Warwick, RI.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <p style="max-width:820px; margin-bottom:36px; color:var(--muted); font-family:'Trebuchet MS', Arial, sans-serif;">Whether you need a bridal tailor for wedding dress alterations, a professional tailor for custom suits tailoring, or want to schedule designer dress alterations or couture tailoring for a unique piece, the fastest way to reach us is by phone at 401-327-6605 during our open hours. You can also send a message through the form below and our team will get back to you to confirm your fitting.</p>
+
+      <div class="contact-grid">
+        <div>
+          <form onsubmit="event.preventDefault(); alert('Thank you. Your message has been received and our team will contact you shortly.');">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+            <label for="service">Service Needed</label>
+            <input type="text" id="service" name="service" placeholder="e.g. Wedding Dress Alterations, Custom Suit">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your garment or fitting needs"></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+        <div>
+          <div class="info-row">
+            <div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div>
+              <h4 style="margin-bottom:4px;">Address</h4>
+              <p style="margin:0; color:var(--muted);">737 Bald Hill Rd, Warwick, RI 02886</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div>
+              <h4 style="margin-bottom:4px;">Phone</h4>
+              <p style="margin:0;"><a href="tel:+14013276605" style="color:var(--muted);">401-327-6605</a></p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+            <div>
+              <h4 style="margin-bottom:4px;">Website</h4>
+              <p style="margin:0;"><a href="http://tayriyan.com" style="color:var(--muted);">tayriyan.com</a></p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div>
+              <h4 style="margin-bottom:4px;">Hours</h4>
+              <p style="margin:0; color:var(--muted);">Mon-Sat 11:30am - 6:30pm</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>
+            <div>
+              <h4 style="margin-bottom:4px;">Payment</h4>
+              <p style="margin:0; color:var(--muted);">Cash, Credit Card</p>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps?cid=13174108168818003860&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+</main>
+
+<!-- FLOATING CALL BUTTON -->
+<a href="tel:+14013276605" class="float-call" aria-label="Call Tayriyan">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+</a>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="https://i.postimg.cc/gjSsGDGJ/dress-alterations.jpg" alt="Tayriyan logo">
+          <strong style="color:#fff; font-size:1.05rem;">Tayriyan<br>Bespoke Tailoring</strong>
+        </div>
+        <p style="color:#a89c8d; max-width:340px;">A bespoke and custom tailoring house in Warwick, RI, specializing in bridal alterations, men's tailoring, evening gowns, and high-end designer alterations.</p>
+        <div class="social-row">
+          <a href="http://tayriyan.com" aria-label="Website"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6cdc1" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20 15.3 15.3 0 010-20z"/></svg></a>
+          <a href="tel:+14013276605" aria-label="Call"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6cdc1" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+          <a href="https://www.google.com/maps?cid=13174108168818003860" aria-label="Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6cdc1" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>737 Bald Hill Rd, Warwick, RI 02886</li>
+          <li><a href="tel:+14013276605">401-327-6605</a></li>
+          <li><a href="http://tayriyan.com">tayriyan.com</a></li>
+          <li>Mon-Sat 11:30am - 6:30pm</li>
+          <li>Cash, CC accepted</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="margin:0;">Copyright 2026 Tayriyan. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function navigate(pageId){
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    var target = document.getElementById('page-' + pageId);
+    if(target){ target.classList.add('active'); }
+    document.querySelectorAll('.nav-link').forEach(a => a.classList.remove('active-link'));
+    var link = document.querySelector('.nav-link[data-page="' + pageId + '"]');
+    if(link){ link.classList.add('active-link'); }
+    window.scrollTo(0,0);
+  }
+  function routeFromHash(){
+    var hash = window.location.hash.replace('#','') || 'home';
+    if(!['home','about','services','contact'].includes(hash)){ hash = 'home'; }
+    navigate(hash);
+  }
+  document.querySelectorAll('.nav-link').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var page = this.getAttribute('data-page');
+      window.location.hash = page;
+    });
+  });
+  window.addEventListener('hashchange', routeFromHash);
+  window.addEventListener('DOMContentLoaded', routeFromHash);
+  routeFromHash();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Tayriyan",
+  "image": "https://i.postimg.cc/gjSsGDGJ/dress-alterations.jpg",
+  "url": "http://tayriyan.com",
+  "telephone": "+14013276605",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "737 Bald Hill Rd",
+    "addressLocality": "Warwick",
+    "addressRegion": "RI",
+    "postalCode": "02886",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "11:30",
+      "closes": "18:30"
+    }
+  ],
+  "priceRange": "$$",
+  "paymentAccepted": "Cash, Credit Card",
+  "sameAs": [
+    "https://www.google.com/maps?cid=13174108168818003860"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"Service","serviceType":"Custom Tailoring","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Luxury Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"High End Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Designer Dress Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Custom Suits Tailoring","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Bridal Tailor","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Wedding Dress Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Custom Wedding Dress Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Men's Tailoring Services","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Evening Gown Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Couture Tailoring","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Bespoke Tailoring","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Suit Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Dress Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Formal Wear Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Bridal Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"},
+    {"@type":"Service","serviceType":"Clothing Alterations","provider":{"@type":"LocalBusiness","name":"Tayriyan"},"areaServed":"Warwick, RI"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What kind of clothing alterations do you handle?",
+      "acceptedAnswer": {"@type": "Answer", "text": "We handle a full range of clothing alterations, from suit alterations and dress alterations to formal wear alterations and everyday garment repairs, for both men's and women's clothing."}
+    },
+    {
+      "@type": "Question",
+      "name": "Do you specialize in wedding dress alterations?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. As a dedicated bridal tailor, wedding dress alterations and custom wedding dress alterations are one of our core specialties, including bustles, hemming, bodice tailoring, and restyling."}
+    },
+    {
+      "@type": "Question",
+      "name": "Can you build a custom suit from scratch?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Custom suits tailoring and men's tailoring services are a major part of what we do, from initial measurements through final fitting."}
+    },
+    {
+      "@type": "Question",
+      "name": "Do you work on designer or couture pieces?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes, designer dress alterations and couture tailoring require extra care, and our tailors are experienced with high-end fabrics, structured linings, and intricate detailing."}
+    },
+    {
+      "@type": "Question",
+      "name": "What are your hours and how do I pay?",
+      "acceptedAnswer": {"@type": "Answer", "text": "We're open Monday through Saturday from 11:30am to 6:30pm. We accept cash and credit card payments."}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
